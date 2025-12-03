@@ -1,8 +1,7 @@
-class Config:
-    SECRET_KEY = "supersecretkey"
-    JWT_SECRET_KEY = "jwtsecret"
+import os
 
-    DB_HOST = "localhost"
-    DB_NAME = "diagnostic_db"
-    DB_USER = "postgres"
-    DB_PASS = "Harshad@_2728"
+class Config:
+    JWT_SECRET_KEY = os.getenv("JWT_SECRET_KEY", "default-secret")
+    DATABASE_URL = os.getenv("DATABASE_URL")
+    SUPABASE_URL = os.getenv("SUPABASE_URL")
+    SUPABASE_KEY = os.getenv("SUPABASE_KEY")
