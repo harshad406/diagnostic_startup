@@ -1,0 +1,44 @@
+name: diagnostic_frontend
+description: "Diagnostic Lab Management App (Web + Mobile)"
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+  # State, Storage, Network
+  shared_preferences: ^2.2.2
+  http: ^1.2.1
+
+  # File Picker for PDF uploads
+  file_picker: ^5.5.0
+
+  # Open links (PDF viewing)
+  url_launcher: ^6.2.5
+
+  # Modern clean fonts
+  google_fonts: ^6.1.0
+
+  # Graph library for analytics dashboard
+  fl_chart: ^0.63.0
+
+  # Smooth animations throughout UI
+  flutter_staggered_animations: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
